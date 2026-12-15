@@ -30,3 +30,6 @@ while True:
     if again.lower() != "да":
         print("Пока!")
         break
+
+
+#created by axer
